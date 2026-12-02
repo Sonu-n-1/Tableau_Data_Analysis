@@ -1,4 +1,4 @@
-# Tabule_Data_Analysis
+# Tableau_Data_Analysis
 ## Project Overview
 This project is an interactive dashboard created in Tableau Public.
 It explores beverage sales-related measures across beverage brands,
